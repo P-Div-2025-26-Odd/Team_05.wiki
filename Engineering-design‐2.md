@@ -57,7 +57,13 @@ Activity-1
 CONCEPT DESIGN
 |Serial No.|Sub functions|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|-------------|---------|---------|---------|---------|
-|1|vehicle identification|RFID card / tags|license plate recognition|
+|1|vehicle identification|RFID card / tags|license plate recognition|QR code scanning|finger print|
+|2|vehicle detection|Ultrasonic sensors|infrared sensors|camera based vision|RFID tags|
+|3|vehicle lifting mechanism|hydraulic system|scissor lift|conveyor belt|chain pully system|
+|4|vehicle movement(horizontal)|motorised platform|sliding rails|conveyer rollers|robotic trolley|
+|5|parking slot allocation|manual input|automatic slot detection|algorithm|cloud based control|
+|6|Safety and security|sensors for obstacle ditection|emergency stop buttons|alarm  system|cctv monitoring|
+|7|User interface|touch screen panal|mobile app|ticketing kiosk|web portal|
 
 
 
