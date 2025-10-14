@@ -13,3 +13,63 @@ Activity-1
 ||the interface is intuitive,with clear instruction and minimal steps|
 ||the system is stress tested for performance|
 ||the system uses sensors and real time data to show available slots|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CONCEPT DESIGN
+|Serial No.|Sub functions|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|-------------|---------|---------|---------|---------|
+|1|vehicle identification|RFID card / tags|license plate recognition|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
