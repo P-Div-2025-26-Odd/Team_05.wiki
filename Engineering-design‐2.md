@@ -1,4 +1,4 @@
-Activity-1
+![morf chart](https://github.com/P-Div-2025-26-Odd/Team_05/commit/6655c1bbad251eaaf29aab686a478003103efef8)Activity-1
 |Function from user perspective|Functions from designer perspective|
 |------------------------------|-----------------------------------|
 |provide an elevated platform for parking|the mechanisms should work only when vaild  fingerprint is scanned |
