@@ -67,7 +67,7 @@ CONCEPT DESIGN
 
 
 
-![Morph Chart]("C:\Users\wind11\OneDrive\Pictures\Screenshots\Screenshot 2025-10-16 143413.png")
+
 ![Morph Chart](https://github.com/P-Div-2025-26-Odd/Team_05/blob/main/Screenshot%202025-10-16%20143413.png)
 
 
