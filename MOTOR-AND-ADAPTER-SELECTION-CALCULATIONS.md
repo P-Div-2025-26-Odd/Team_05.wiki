@@ -108,3 +108,11 @@ Tₜ = T \cdot 1.5 = 3.41 \cdot 1.5 = 5.11 \, \text{Kg·cm}
 ### Final Output:
 - Torque = **5.11 Kg·cm**
 - Speed = **30 RPM**
+
+
+## **Adapter Selection**
+Adapter Calculations:
+
+POWER VALUE=2 * 5 * 1.2=12V
+
+BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS
