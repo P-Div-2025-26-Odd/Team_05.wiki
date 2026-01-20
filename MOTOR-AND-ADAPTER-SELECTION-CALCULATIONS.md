@@ -1,4 +1,4 @@
-## ⚙️ Vertical Motor Torque Calculation
+##  Vertical Motor Torque Calculation
 
 ### Given:
 - Force, F = m + m(ω) = 598.85 g = 0.598 kg
@@ -60,7 +60,7 @@ T = Tₜ \cdot 1.5 = 7.315 \, \text{Kg·cm}
 **Final Output:**
 - Torque = **7.315 Kg·cm**
 - Speed = **10 RPM**
-## ⚙️ Horizontal Motor Torque Calculation
+##  Horizontal Motor Torque Calculation
 
 ### Given:
 - Mass, m = 0.2 kg
